@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1350" width="1080" height="1350">
+<defs><style>
+@import url("https://fonts.googleapis.com/css2?family=Gaegu:wght@700&amp;family=Gowun+Dodum&amp;display=swap");
+.gaegu { font-family: Gaegu, "Gowun Dodum", sans-serif; font-weight: 700; }
+.gowun { font-family: "Gowun Dodum", "Nanum Gothic", sans-serif; }
+</style></defs>
+<circle cx="940" cy="180" r="120" fill="#F4C0D1" opacity="0.55"/>
+<circle cx="130" cy="1180" r="160" fill="#F4C0D1" opacity="0.4"/>
+<circle cx="900" cy="1240" r="60" fill="#ED93B1" opacity="0.5"/>
+<rect x="90" y="140" width="220" height="56" fill="#ED93B1" opacity="1.0" rx="28" ry="28"/>
+<text x="200" y="174" font-size="28" fill="#FFFFFF" class="gaegu" text-anchor="middle">2026 TREND</text>
+<text x="90" y="272" font-size="32" fill="#993556" class="gowun" text-anchor="start" letter-spacing="2">K-뷰티 · 스킨케어</text>
+<text x="90" y="476" font-size="115" fill="#4B1528" class="gaegu" text-anchor="start">10단계 루틴,</text>
+<text x="90" y="626" font-size="115" fill="#4B1528" class="gaegu" text-anchor="start">사실</text>
+<text x="283" y="626" font-size="115" fill="#D4537E" class="gaegu" text-anchor="start">'독'</text>
+<text x="454" y="626" font-size="115" fill="#4B1528" class="gaegu" text-anchor="start">이었</text>
+<text x="90" y="776" font-size="115" fill="#4B1528" class="gaegu" text-anchor="start">어요</text>
+<text x="283" y="776" font-size="115" fill="#D4537E" class="gaegu" text-anchor="start">.</text>
+<text x="90" y="929" font-size="38" fill="#993556" class="gowun" text-anchor="start">많이 바를수록 좋은 시대는 끝.</text>
+<text x="90" y="995" font-size="38" fill="#993556" class="gowun" text-anchor="start">이제는 '적게'가 진짜 케어를 만든다</text>
+<circle cx="104" cy="1212" r="14" fill="#D4537E" opacity="1.0"/>
+<text x="134" y="1221" font-size="34" fill="#4B1528" class="gaegu" text-anchor="start">Skinimalism · 스키니멀리즘</text>
+<text x="90" y="1295" font-size="24" fill="#993556" class="gowun" text-anchor="start">2026 K-뷰티 핵심 트렌드 키워드</text>
+<rect x="840" y="1200" width="150" height="56" fill="#4B1528" opacity="1.0" rx="28" ry="28"/>
+<text x="915" y="1232" font-size="26" fill="#FBEAF0" class="gaegu" text-anchor="middle">SWIPE --&gt;</text>
+</svg>

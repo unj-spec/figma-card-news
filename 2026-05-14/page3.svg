@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1350" width="1080" height="1350">
+<defs><style>
+@import url("https://fonts.googleapis.com/css2?family=Gaegu:wght@700&amp;family=Gowun+Dodum&amp;display=swap");
+.gaegu { font-family: Gaegu, "Gowun Dodum", sans-serif; font-weight: 700; }
+.gowun { font-family: "Gowun Dodum", "Nanum Gothic", sans-serif; }
+</style></defs>
+<circle cx="980" cy="120" r="80" fill="#F4C0D1" opacity="0.45"/>
+<rect x="90" y="130" width="76" height="56" fill="#ED93B1" opacity="1.0" rx="28" ry="28"/>
+<text x="128" y="164" font-size="28" fill="#FFFFFF" class="gaegu" text-anchor="middle">02</text>
+<text x="184" y="175" font-size="26" fill="#993556" class="gowun" text-anchor="start">스키니멀 케어 5원칙</text>
+<text x="90" y="280" font-size="78" fill="#4B1528" class="gaegu" text-anchor="start">2026, 진짜</text>
+<text x="90" y="380" font-size="78" fill="#4B1528" class="gaegu" text-anchor="start">좋은 피부의</text>
+<text x="90" y="480" font-size="78" fill="#D4537E" class="gaegu" text-anchor="start">'5가지 원칙'</text>
+<rect x="90" y="640" width="900" height="110" fill="#FFFFFF" opacity="1.0" rx="24" ry="24" stroke="#F4C0D1" stroke-width="2"/>
+<circle cx="150" cy="695" r="30" fill="#FBEAF0" opacity="1.0"/>
+<text x="150" y="699" font-size="30" fill="#D4537E" class="gaegu" text-anchor="middle">01</text>
+<text x="210" y="685" font-size="32" fill="#4B1528" class="gaegu" text-anchor="start">클렌징은 한 번만</text>
+<text x="210" y="731" font-size="21" fill="#993556" class="gowun" text-anchor="start">— 약산성 폼 1개로 충분</text>
+<rect x="90" y="766" width="900" height="110" fill="#FFFFFF" opacity="1.0" rx="24" ry="24" stroke="#F4C0D1" stroke-width="2"/>
+<circle cx="150" cy="821" r="30" fill="#FBEAF0" opacity="1.0"/>
+<text x="150" y="825" font-size="30" fill="#D4537E" class="gaegu" text-anchor="middle">02</text>
+<text x="210" y="811" font-size="32" fill="#4B1528" class="gaegu" text-anchor="start">보습은 멀티 크림으로</text>
+<text x="210" y="857" font-size="21" fill="#993556" class="gowun" text-anchor="start">— 토너 · 에센스 · 크림 통합</text>
+<rect x="90" y="892" width="900" height="110" fill="#FFFFFF" opacity="1.0" rx="24" ry="24" stroke="#F4C0D1" stroke-width="2"/>
+<circle cx="150" cy="947" r="30" fill="#FBEAF0" opacity="1.0"/>
+<text x="150" y="951" font-size="30" fill="#D4537E" class="gaegu" text-anchor="middle">03</text>
+<text x="210" y="937" font-size="32" fill="#4B1528" class="gaegu" text-anchor="start">세럼은 1~2개로 집중</text>
+<text x="210" y="983" font-size="21" fill="#993556" class="gowun" text-anchor="start">— 고농축 성분에만 투자</text>
+<rect x="90" y="1018" width="900" height="110" fill="#FFFFFF" opacity="1.0" rx="24" ry="24" stroke="#F4C0D1" stroke-width="2"/>
+<circle cx="150" cy="1073" r="30" fill="#FBEAF0" opacity="1.0"/>
+<text x="150" y="1077" font-size="30" fill="#D4537E" class="gaegu" text-anchor="middle">04</text>
+<text x="210" y="1063" font-size="32" fill="#4B1528" class="gaegu" text-anchor="start">선크림은 톤업으로</text>
+<text x="210" y="1109" font-size="21" fill="#993556" class="gowun" text-anchor="start">— 메이크업 베이스 겸용</text>
+<rect x="90" y="1144" width="900" height="110" fill="#D4537E" opacity="1.0" rx="24" ry="24"/>
+<circle cx="150" cy="1199" r="30" fill="#FBEAF0" opacity="1.0"/>
+<text x="150" y="1203" font-size="30" fill="#D4537E" class="gaegu" text-anchor="middle">05</text>
+<text x="210" y="1189" font-size="32" fill="#FFFFFF" class="gaegu" text-anchor="start">주 2회 '아무것도 안 바르기'</text>
+<text x="210" y="1235" font-size="21" fill="#FBEAF0" class="gowun" text-anchor="start">— 피부 자생력을 위한 휴식</text>
+<text x="990" y="1351" font-size="22" fill="#993556" class="gowun" text-anchor="end">03 / 04</text>
+</svg>

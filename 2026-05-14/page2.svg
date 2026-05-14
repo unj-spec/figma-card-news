@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1350" width="1080" height="1350">
+<defs><style>
+@import url("https://fonts.googleapis.com/css2?family=Gaegu:wght@700&amp;family=Gowun+Dodum&amp;display=swap");
+.gaegu { font-family: Gaegu, "Gowun Dodum", sans-serif; font-weight: 700; }
+.gowun { font-family: "Gowun Dodum", "Nanum Gothic", sans-serif; }
+</style></defs>
+<circle cx="980" cy="120" r="80" fill="#F4C0D1" opacity="0.45"/>
+<circle cx="80" cy="1260" r="100" fill="#F4C0D1" opacity="0.35"/>
+<rect x="90" y="130" width="76" height="56" fill="#ED93B1" opacity="1.0" rx="28" ry="28"/>
+<text x="128" y="164" font-size="28" fill="#FFFFFF" class="gaegu" text-anchor="middle">01</text>
+<text x="184" y="175" font-size="26" fill="#993556" class="gowun" text-anchor="start">스키니멀리즘이 뭔가요?</text>
+<text x="90" y="346" font-size="100" fill="#4B1528" class="gaegu" text-anchor="start">피부(Skin)와</text>
+<text x="90" y="486" font-size="100" fill="#4B1528" class="gaegu" text-anchor="start">미니멀</text>
+<text x="340" y="486" font-size="100" fill="#D4537E" class="gaegu" text-anchor="start">(Minimal)</text>
+<text x="90" y="626" font-size="100" fill="#4B1528" class="gaegu" text-anchor="start">이 만난 시대.</text>
+<rect x="90" y="780" width="900" height="2" fill="#ED93B1" opacity="0.5"/>
+<text x="90" y="864" font-size="34" fill="#4B1528" class="gowun" text-anchor="start">지금까지 케어는</text>
+<text x="90" y="924" font-size="34" fill="#993556" class="gowun" text-anchor="start">'많이, 자주, 더 좋게'</text>
+<text x="372" y="924" font-size="34" fill="#4B1528" class="gowun" text-anchor="start">였어요.</text>
+<text x="90" y="1024" font-size="34" fill="#4B1528" class="gowun" text-anchor="start">2026년의 케어는</text>
+<text x="90" y="1084" font-size="34" fill="#D4537E" class="gowun" text-anchor="start">'적게, 정확히, 충분히'</text>
+<text x="391" y="1084" font-size="34" fill="#4B1528" class="gowun" text-anchor="start">예요.</text>
+<rect x="90" y="1180" width="900" height="120" fill="#FBEAF0" opacity="1.0" rx="28" ry="28" stroke="#ED93B1" stroke-width="2"/>
+<text x="130" y="1256" font-size="32" fill="#4B1528" class="gowun" text-anchor="start">&quot;바를수록 </text>
+<text x="272" y="1256" font-size="32" fill="#D4537E" class="gowun" text-anchor="start">피부가 숨막혔어요&quot;</text>
+<text x="990" y="1351" font-size="22" fill="#993556" class="gowun" text-anchor="end">02 / 04</text>
+</svg>

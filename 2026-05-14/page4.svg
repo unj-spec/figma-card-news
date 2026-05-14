@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1350" width="1080" height="1350">
+<defs><style>
+@import url("https://fonts.googleapis.com/css2?family=Gaegu:wght@700&amp;family=Gowun+Dodum&amp;display=swap");
+.gaegu { font-family: Gaegu, "Gowun Dodum", sans-serif; font-weight: 700; }
+.gowun { font-family: "Gowun Dodum", "Nanum Gothic", sans-serif; }
+</style></defs>
+<circle cx="940" cy="180" r="120" fill="#F4C0D1" opacity="0.55"/>
+<circle cx="130" cy="1180" r="160" fill="#F4C0D1" opacity="0.4"/>
+<circle cx="900" cy="1100" r="40" fill="#ED93B1" opacity="0.6"/>
+<rect x="90" y="150" width="76" height="56" fill="#ED93B1" opacity="1.0" rx="28" ry="28"/>
+<text x="128" y="184" font-size="28" fill="#FFFFFF" class="gaegu" text-anchor="middle">03</text>
+<text x="184" y="195" font-size="26" fill="#993556" class="gowun" text-anchor="start">당신의 차례예요</text>
+<text x="90" y="385" font-size="105" fill="#4B1528" class="gaegu" text-anchor="start">오늘 당신은</text>
+<text x="90" y="525" font-size="105" fill="#4B1528" class="gaegu" text-anchor="start">몇 개의</text>
+<text x="396" y="525" font-size="105" fill="#D4537E" class="gaegu" text-anchor="start">'제품'</text>
+<text x="639" y="525" font-size="105" fill="#4B1528" class="gaegu" text-anchor="start">을</text>
+<text x="90" y="665" font-size="105" fill="#4B1528" class="gaegu" text-anchor="start">바르고 있나요?</text>
+<text x="90" y="828" font-size="32" fill="#993556" class="gowun" text-anchor="start">댓글로 '나의 스킨케어 단계'를 공유해주세요.</text>
+<text x="90" y="883" font-size="32" fill="#993556" class="gowun" text-anchor="start">가장 미니멀한 루틴엔 답글로 인사드릴게요.</text>
+<rect x="90" y="960" width="900" height="260" fill="#D4537E" opacity="1.0" rx="32" ry="32"/>
+<circle cx="150" cy="1027" r="22" fill="#FBEAF0" opacity="1.0"/>
+<polyline points="142,1027 148,1033 160,1021" fill="none" stroke="#D4537E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="214" y="1040" font-size="30" fill="#FFFFFF" class="gaegu" text-anchor="start">저장하고 다시 보기</text>
+<circle cx="150" cy="1102" r="22" fill="#FBEAF0" opacity="1.0"/>
+<polyline points="142,1102 148,1108 160,1096" fill="none" stroke="#D4537E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="214" y="1115" font-size="30" fill="#FFFFFF" class="gaegu" text-anchor="start">친구에게 공유하기</text>
+<circle cx="150" cy="1177" r="22" fill="#FBEAF0" opacity="1.0"/>
+<polyline points="142,1177 148,1183 160,1171" fill="none" stroke="#D4537E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="214" y="1190" font-size="30" fill="#FFFFFF" class="gaegu" text-anchor="start">@skinnscience 팔로우</text>
+<rect x="90" y="1252" width="900" height="2" fill="#ED93B1" opacity="0.5"/>
+<circle cx="104" cy="1295" r="14" fill="#D4537E" opacity="1.0"/>
+<text x="134" y="1301" font-size="30" fill="#4B1528" class="gaegu" text-anchor="start">@skinnscience</text>
+<text x="990" y="1351" font-size="22" fill="#993556" class="gowun" text-anchor="end">04 / 04</text>
+</svg>
